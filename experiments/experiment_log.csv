@@ -1,0 +1,3 @@
+run_id,timestamp_utc,dataset,model_name,artifact_path,param_n_estimators,param_max_depth,param_random_state,param_test_size,metric_accuracy,metric_macro_f1
+20260525_054945,2026-05-25T05:49:45.586610+00:00,Iris,RandomForestClassifier,models/iris_random_forest_20260525_054945.joblib,100,3,42,0.2,0.9667,0.9666
+20260525_060011,2026-05-25T06:00:11.712460+00:00,Iris,RandomForestClassifier,models/iris_random_forest_20260525_060011.joblib,100,3,42,0.2,0.9667,0.9666
